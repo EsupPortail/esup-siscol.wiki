@@ -1,11 +1,13 @@
-Coté Pégase, le champs Césure de l'inscription validé pour l'étudiant peut avoir 3 valeurs :
+# Coté Pégase, 
+le champs Césure de l'inscription validé pour l'étudiant peut avoir 3 valeurs :
 - ANNEE
 - SEMESTRE
 - SANS
 
 Voici un exemple d'un étudiant  :
 
-Coté ESUP-SiScol, le paramétrage reprend ses valeurs pour les transcoder afin de reprendre les valeurs possibles qu'on pouvait avoir dans Apogée pour les cursus aménagés :
+# Coté ESUP-SiScol, 
+le paramétrage reprend ses valeurs pour les transcoder afin de reprendre les valeurs possibles qu'on pouvait avoir dans Apogée pour les cursus aménagés :
   pcscol:
     cesures:
        ANNEE: 1
