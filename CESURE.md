@@ -5,6 +5,9 @@ le champs Césure de l'inscription validé pour l'étudiant peut avoir 3 valeurs
 - SANS
 
 Voici un exemple d'un étudiant  :
+<img width="521" height="165" alt="image" src="https://github.com/user-attachments/assets/9283f17e-c4f3-4255-aa20-1d7fb2e0212a" />
+
+
 
 # Coté ESUP-SiScol, 
 le paramétrage reprend ses valeurs pour les transcoder afin de reprendre les valeurs possibles qu'on pouvait avoir dans Apogée pour les cursus aménagés :
